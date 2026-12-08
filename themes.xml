@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.BhojpuriBeats" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:statusBarColor">#09090C</item>
+        <item name="android:navigationBarColor">#111117</item>
+        <item name="android:windowBackground">#09090C</item>
+    </style>
+</resources>
